@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spot the Difference — Park, Beach &amp; Night City</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header id="hud">
+  <h1>🔍 Spot the Difference</h1>
+  <div id="level-name">Level 1 · Sunny Park</div>
+  <div id="counter">Remaining: <b id="remaining">9</b> · Found: <b id="found">0</b>/9</div>
+  <div id="score-box">Score <b id="score">0</b> · ⏱ <b id="timer">0:00</b> · Mistakes <b id="mistakes">0</b></div>
+  <div id="bar"><div id="bar-fill"></div></div>
+  <nav>
+    <button id="btn-hint" type="button">💡 Hint (H) −30</button>
+    <button id="btn-restart" type="button">↺ Restart (R)</button>
+    <button id="btn-next" type="button">Next level (N) →</button>
+  </nav>
+</header>
+<main id="board">
+  <figure><canvas id="pic-a" width="560" height="400"></canvas><figcaption>Picture A</figcaption></figure>
+  <figure><canvas id="pic-b" width="560" height="400"></canvas><figcaption>Picture B — click a difference on either picture</figcaption></figure>
+</main>
+<p id="message">Find all 9 differences. Faster finds earn bonus points; wrong clicks cost 50.</p>
+<script src="src/scenes.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
